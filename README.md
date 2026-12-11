@@ -2,17 +2,15 @@
 
 > **Read-only archive of released versions of ianm/oauth-amazon.** Not for installation: use [Packagist](https://packagist.org/packages/ianm/oauth-amazon) or the [upstream repository](https://github.com/imorland/flarum-ext-oauth-amazon).
 
-**3** versions archived · Latest: [`1.0.2`](https://github.com/flarchive/ianm-oauth-amazon/tree/archive/v1.0.2) · License: `MIT` · Flarum: `^1.2.0`
+**0** versions archived · Latest: [`2.0.0`](https://github.com/flarchive/imorland-flarum-ext-oauth-amazon/tree/archive/v2.0.0) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `1.0.0` | 2021-10-13 | `^1.0.0` | [Browse](https://github.com/flarchive/ianm-oauth-amazon/tree/archive/v1.0.0) |
-| `1.0.1` | 2022-05-20 | `^1.2.0` | [Browse](https://github.com/flarchive/ianm-oauth-amazon/tree/archive/v1.0.1) |
-| `1.0.2` | 2022-11-16 | `^1.2.0` | [Browse](https://github.com/flarchive/ianm-oauth-amazon/tree/archive/v1.0.2) |
+| — | — | — | — |
 
-Catalog entry: [packages/ianm-oauth-amazon.json](https://github.com/flarchive/archive-index/blob/main/packages/ianm-oauth-amazon.json)
+Catalog entry: [packages/imorland-flarum-ext-oauth-amazon.json](https://github.com/flarchive/archive-index/blob/main/packages/imorland-flarum-ext-oauth-amazon.json)
 
 ## About this archive
 
